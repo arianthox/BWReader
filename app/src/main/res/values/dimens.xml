@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="title_margin_top">30dp</dimen>
+
+    <!-- Common -->
+    <dimen name="margin_large">36dp</dimen>
+    <dimen name="margin_medium">24dp</dimen>
+    <dimen name="margin_default">16dp</dimen>
+    <dimen name="margin_small">8dp</dimen>
+    <dimen name="text_size_section_header">16sp</dimen>
+
+    <!-- Guidelines -->
+    <item name="guideline_left" type="dimen">0.03</item>
+    <item name="guideline_right" type="dimen">0.97</item>
+    <item name="guideline_bottom" type="dimen">0.97</item>
+    <item name="guideline_center_horizontal" type="dimen">0.5</item>
+
+    <!-- Start screen -->
+    <dimen name="start_list_icon">36dp</dimen>
+    <dimen name="text_start_list_name">18sp</dimen>
+
+</resources>

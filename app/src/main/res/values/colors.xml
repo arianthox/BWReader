@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#008577</color>
+    <color name="colorPrimaryDark">#00574B</color>
+    <color name="colorAccent">#669A48</color>
+    <color name="bw_light_gray">#D3D3D3</color>
+    <color name="bw_lighter_gray">#EBEBEB</color>
+    <color name="bw_orange">#F19A38</color>
+    <color name="bw_blue">#2D78F6</color>
+    <color name="bw_gray">#8E8E93</color>
+</resources>
